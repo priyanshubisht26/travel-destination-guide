@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A sample travel destination guide to Uttarakhand.">
+  <title>Enquiry | Explore Uttarakhand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="index.html">Explore Uttarakhand<small>Travel Destination Guide</small></a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><details><summary>Places</summary><div><a href="mussoorie.html">Mussoorie</a><a href="nainital.html">Nainital</a><a href="rishikesh.html">Rishikesh</a></div></details></li><li><a href="itineraries.html">Itineraries</a></li><li><a href="budget.html">Budget</a></li><li><a href="tips.html">Travel Tips</a></li><li><a href="enquiry.html" class="active" aria-current="page">Enquiry</a></li></ul></nav>
+  </div>
+</header>
+<main>
+<section class="page-intro"><div class="container"><p class="breadcrumb"><a href="index.html">Home</a> / Travel enquiry</p><h1>Travel enquiry</h1><p>Fill in the form with your sample travel enquiry.</p></div></section><div class="container"><section class="panel"><h2>Enquiry form</h2><p class="note">This is a classroom demo. Use sample details. Submissions are stored only in this browser and are not sent to a travel agent or email address.</p><form id="enquiryForm"><div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" placeholder="Enter your name" required maxlength="100"></div><div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" placeholder="name@example.com" required maxlength="150"></div><div class="field"><label for="destination">Destination *</label><select id="destination" name="destination" required><option value="">Choose a destination</option><option>Mussoorie</option><option>Nainital</option><option>Rishikesh</option></select></div><div class="field"><label for="message">Your enquiry *</label><textarea id="message" name="message" placeholder="Ask about dates, travel plans or accommodation..." required maxlength="1000"></textarea></div><button type="submit">Submit enquiry</button> <button type="button" id="clearEnquiry">Clear saved enquiry</button><p id="formMessage" role="status" aria-live="polite"></p></form></section></div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div><strong>Explore Uttarakhand</strong><p>Travel Destination Guide • Academic project</p><p>For enquiries, use the <a href="enquiry.html">enquiry form</a>.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="credits.html">Photo credits</a><a href="https://github.com/priyanshubisht26/travel-destination-guide/archive/refs/heads/main.zip" download>Project source</a></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
