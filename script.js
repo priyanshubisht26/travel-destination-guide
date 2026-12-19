@@ -1,3 +1,10 @@
+// Remove optional referral tracking from the visible URL without reloading.
+const cleanUrl = new URL(window.location.href);
+if (cleanUrl.searchParams.has("utm_source")) {
+  cleanUrl.searchParams.delete("utm_source");
+  window.history.replaceState(null, "", cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
+}
+
 // Handle the enquiry form. HTML checks required fields and the email type first.
 const enquiryForm = document.getElementById("enquiryForm");
 if (enquiryForm) {
